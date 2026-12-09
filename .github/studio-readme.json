@@ -1,0 +1,10 @@
+{
+  "title": "notebook",
+  "description": "平时开发日记。",
+  "navigation": {
+    "项目介绍": "#overview",
+    "支持": "#support",
+    "问题反馈": "https://github.com/phenix3443/notebook/issues"
+  },
+  "badges": []
+}
